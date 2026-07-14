@@ -1,0 +1,25 @@
+.notfound-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 70vh;
+  text-align: center;
+  direction: rtl;
+}
+
+.notfound-container h1 {
+  font-size: 8rem;
+  color: #e74c3c;
+  margin: 0;
+}
+
+.notfound-container h2 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.notfound-container p {
+  color: #7f8c8d;
+  margin-bottom: 30px;
+}
